@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { loadResults, setUnlocked } from '@/lib/store';
+import { loadResults } from '@/lib/store';
 import type { SavingsResult } from '@/types';
 
 const REC_ICONS: Record<string, string> = {
@@ -40,9 +40,29 @@ export default function ResultsPage() {
     setLoading(false);
   }, [router]);
 
-  function handleUnlock() {
-    setUnlocked(true);
-    router.push('/report');
+  const [checkoutLoading, setCheckoutLoading] = useState(false);
+  const [checkoutError, setCheckoutError] = useState<string | null>(null);
+
+  async function handleUnlock() {
+    setCheckoutLoading(true);
+    setCheckoutError(null);
+    try {
+      const res = await fetch('/api/checkout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ scanId: Date.now().toString() }),
+      });
+      const data = await res.json();
+      if (data.url) {
+        window.location.href = data.url;
+      } else {
+        setCheckoutError('Could not start checkout. Please try again.');
+        setCheckoutLoading(false);
+      }
+    } catch {
+      setCheckoutError('Something went wrong. Please try again.');
+      setCheckoutLoading(false);
+    }
   }
 
   if (loading) {
@@ -222,11 +242,16 @@ export default function ResultsPage() {
 
             <Button
               onClick={handleUnlock}
+              disabled={checkoutLoading}
               size="lg"
-              className="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-lg py-6 rounded-xl shadow-lg shadow-emerald-500/20"
+              className="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-lg py-6 rounded-xl shadow-lg shadow-emerald-500/20 disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              Unlock Full Report — $4.99
+              {checkoutLoading ? 'Redirecting to checkout...' : 'Unlock Full Report — $4.99'}
             </Button>
+
+            {checkoutError && (
+              <p className="text-red-400 text-sm text-center">{checkoutError}</p>
+            )}
 
             <p className="text-zinc-600 text-xs text-center">
               You found ${results.monthlySavings.toFixed(2)}/month in savings. This report pays for itself in {results.monthlySavings > 0 ? Math.ceil(4.99 / results.monthlySavings) : '?'} day{Math.ceil(4.99 / Math.max(results.monthlySavings, 0.01)) !== 1 ? 's' : ''}.

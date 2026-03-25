@@ -34,10 +34,16 @@ export function loadResults(): SavingsResult | null {
   } catch { return null; }
 }
 
-export function setUnlocked(val: boolean) {
-  if (typeof window !== 'undefined') localStorage.setItem(UNLOCKED_KEY, val ? '1' : '0');
+export function setUnlocked(stripeSessionId: string) {
+  if (typeof window !== 'undefined') localStorage.setItem(UNLOCKED_KEY, stripeSessionId);
+}
+export function getUnlockToken(): string | null {
+  if (typeof window === 'undefined') return null;
+  return localStorage.getItem(UNLOCKED_KEY);
 }
 export function isUnlocked(): boolean {
   if (typeof window === 'undefined') return false;
-  return localStorage.getItem(UNLOCKED_KEY) === '1';
+  const token = localStorage.getItem(UNLOCKED_KEY);
+  // Must be a Stripe session ID (starts with cs_) — not just '1'
+  return typeof token === 'string' && token.startsWith('cs_');
 }

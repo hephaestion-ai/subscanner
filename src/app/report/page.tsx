@@ -1,12 +1,12 @@
 'use client';
 
-import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { Suspense, useEffect, useState } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { loadResults, isUnlocked } from '@/lib/store';
+import { loadResults, isUnlocked, setUnlocked } from '@/lib/store';
 import type { SavingsResult } from '@/types';
 
 const REC_ICONS: Record<string, string> = {
@@ -34,24 +34,60 @@ const REC_COLORS: Record<string, string> = {
 };
 
 export default function ReportPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen bg-zinc-950 flex items-center justify-center">
+        <div className="text-zinc-400 text-lg animate-pulse">Loading your report...</div>
+      </div>
+    }>
+      <ReportContent />
+    </Suspense>
+  );
+}
+
+function ReportContent() {
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [results, setResults] = useState<SavingsResult | null>(null);
   const [loading, setLoading] = useState(true);
   const [checked, setChecked] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
-    if (!isUnlocked()) {
-      router.push('/results');
-      return;
+    async function init() {
+      const sessionId = searchParams.get('session_id');
+
+      // If returning from Stripe with a session_id, verify server-side
+      if (sessionId) {
+        try {
+          const res = await fetch(`/api/verify-session?session_id=${sessionId}`);
+          const data = await res.json();
+          if (data.unlocked) {
+            setUnlocked(sessionId);
+            // Clean the URL
+            window.history.replaceState({}, '', '/report');
+          } else {
+            router.push('/results');
+            return;
+          }
+        } catch {
+          router.push('/results');
+          return;
+        }
+      } else if (!isUnlocked()) {
+        router.push('/results');
+        return;
+      }
+
+      const r = loadResults();
+      if (!r) {
+        router.push('/scan');
+        return;
+      }
+      setResults(r);
+      setLoading(false);
     }
-    const r = loadResults();
-    if (!r) {
-      router.push('/scan');
-      return;
-    }
-    setResults(r);
-    setLoading(false);
-  }, [router]);
+    init();
+  }, [router, searchParams]);
 
   function toggleCheck(key: string) {
     setChecked(prev => ({ ...prev, [key]: !prev[key] }));
