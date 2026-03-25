@@ -1,0 +1,382 @@
+[
+  {
+    "id": "disney_bundle_duo_basic",
+    "name": "Disney Bundle Duo Basic",
+    "type": "bundle",
+    "included_services": ["disney_plus", "hulu"],
+    "included_tiers": {
+      "disney_plus": "Basic (With Ads)",
+      "hulu": "Hulu (With Ads)"
+    },
+    "monthlyPrice": 10.99,
+    "individualMonthlyTotal": 21.98,
+    "monthlySavings": 10.99,
+    "conditions": "Ad-supported versions of both services.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "disney_bundle_duo_premium",
+    "name": "Disney Bundle Duo Premium",
+    "type": "bundle",
+    "included_services": ["disney_plus", "hulu"],
+    "included_tiers": {
+      "disney_plus": "Premium (No Ads)",
+      "hulu": "Hulu (No Ads)"
+    },
+    "monthlyPrice": 21.99,
+    "individualMonthlyTotal": 35.98,
+    "monthlySavings": 13.99,
+    "conditions": "Ad-free versions of both services.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "disney_bundle_trio_basic",
+    "name": "Disney Bundle Trio Basic (Disney+ / Hulu / ESPN+)",
+    "type": "bundle",
+    "included_services": ["disney_plus", "hulu", "espn_plus"],
+    "included_tiers": {
+      "disney_plus": "Basic (With Ads)",
+      "hulu": "Hulu (With Ads)",
+      "espn_plus": "ESPN+ (With Ads)"
+    },
+    "monthlyPrice": 17.99,
+    "individualMonthlyTotal": 34.97,
+    "monthlySavings": 16.98,
+    "conditions": "Ad-supported versions of all three services.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "disney_bundle_trio_premium",
+    "name": "Disney Bundle Trio Premium (Disney+ / Hulu / ESPN+)",
+    "type": "bundle",
+    "included_services": ["disney_plus", "hulu", "espn_plus"],
+    "included_tiers": {
+      "disney_plus": "Premium (No Ads)",
+      "hulu": "Hulu (No Ads)",
+      "espn_plus": "ESPN+ (With Ads)"
+    },
+    "monthlyPrice": 27.99,
+    "individualMonthlyTotal": 48.97,
+    "monthlySavings": 20.98,
+    "conditions": "Disney+ and Hulu are ad-free. ESPN+ remains ad-supported.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "disney_hulu_espn_unlimited_basic",
+    "name": "Disney+ / Hulu / ESPN Unlimited Bundle (With Ads)",
+    "type": "bundle",
+    "included_services": ["disney_plus", "hulu", "espn_unlimited"],
+    "included_tiers": {
+      "disney_plus": "Basic (With Ads)",
+      "hulu": "Hulu (With Ads)",
+      "espn_unlimited": "ESPN Unlimited (With Ads)"
+    },
+    "monthlyPrice": 35.99,
+    "individualMonthlyTotal": 51.97,
+    "monthlySavings": 15.98,
+    "conditions": "All services ad-supported. Includes live ESPN linear channels.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "max_disney_hulu_ad_free",
+    "name": "Max + Disney+ + Hulu (Ad-Free, 4K)",
+    "type": "bundle",
+    "included_services": ["max", "disney_plus", "hulu"],
+    "included_tiers": {
+      "max": "Ad-Free or Ultimate",
+      "disney_plus": "Premium (No Ads)",
+      "hulu": "Hulu (No Ads)"
+    },
+    "monthlyPrice": 33.00,
+    "individualMonthlyTotal": 53.97,
+    "monthlySavings": 20.97,
+    "conditions": "Ad-free bundle with 4K streaming. Available through Verizon, Disney, or Max directly.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_one_individual",
+    "name": "Apple One Individual",
+    "type": "bundle",
+    "included_services": ["apple_music", "apple_tv_plus", "apple_arcade", "icloud_plus"],
+    "included_tiers": {
+      "apple_music": "Individual",
+      "apple_tv_plus": "Monthly",
+      "apple_arcade": "Standard",
+      "icloud_plus": "50 GB"
+    },
+    "monthlyPrice": 19.95,
+    "individualMonthlyTotal": 28.96,
+    "monthlySavings": 9.01,
+    "conditions": "Single user only. 50 GB iCloud storage included.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_one_family",
+    "name": "Apple One Family",
+    "type": "bundle",
+    "included_services": ["apple_music", "apple_tv_plus", "apple_arcade", "icloud_plus"],
+    "included_tiers": {
+      "apple_music": "Family",
+      "apple_tv_plus": "Monthly",
+      "apple_arcade": "Standard",
+      "icloud_plus": "200 GB"
+    },
+    "monthlyPrice": 25.95,
+    "individualMonthlyTotal": 36.96,
+    "monthlySavings": 11.01,
+    "conditions": "Share with up to 5 family members. 200 GB iCloud storage included.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_one_premier",
+    "name": "Apple One Premier",
+    "type": "bundle",
+    "included_services": ["apple_music", "apple_tv_plus", "apple_arcade", "icloud_plus", "apple_news_plus", "apple_fitness_plus"],
+    "included_tiers": {
+      "apple_music": "Family",
+      "apple_tv_plus": "Monthly",
+      "apple_arcade": "Standard",
+      "icloud_plus": "2 TB",
+      "apple_news_plus": "Standard",
+      "apple_fitness_plus": "Monthly"
+    },
+    "monthlyPrice": 37.95,
+    "individualMonthlyTotal": 66.94,
+    "monthlySavings": 28.99,
+    "conditions": "Share with up to 5 family members. 2 TB iCloud storage. Best value Apple bundle.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "youtube_premium_family",
+    "name": "YouTube Premium Family Plan",
+    "type": "bundle",
+    "included_services": ["youtube_premium"],
+    "included_tiers": {
+      "youtube_premium": "Family"
+    },
+    "monthlyPrice": 22.99,
+    "individualMonthlyTotal": 69.95,
+    "monthlySavings": 46.96,
+    "conditions": "Up to 5 family members (ages 13+) in same household. Includes YouTube Music Premium for all members. Savings vs 5 individual plans.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "spotify_duo",
+    "name": "Spotify Premium Duo",
+    "type": "bundle",
+    "included_services": ["spotify"],
+    "included_tiers": {
+      "spotify": "Duo"
+    },
+    "monthlyPrice": 17.99,
+    "individualMonthlyTotal": 25.98,
+    "monthlySavings": 7.99,
+    "conditions": "2 Premium accounts for people at the same address. Includes Duo Mix.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "spotify_family",
+    "name": "Spotify Premium Family",
+    "type": "bundle",
+    "included_services": ["spotify"],
+    "included_tiers": {
+      "spotify": "Family"
+    },
+    "monthlyPrice": 20.99,
+    "individualMonthlyTotal": 77.94,
+    "monthlySavings": 56.95,
+    "conditions": "Up to 6 Premium accounts, same address. Savings vs 6 individual plans. Includes explicit content filter for kids.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "walmart_plus_paramount",
+    "name": "Walmart+ with Paramount+ Essential",
+    "type": "bundle",
+    "included_services": ["walmart_plus", "paramount_plus"],
+    "included_tiers": {
+      "walmart_plus": "Monthly",
+      "paramount_plus": "Essential (With Ads)"
+    },
+    "monthlyPrice": 12.95,
+    "individualMonthlyTotal": 21.94,
+    "monthlySavings": 8.99,
+    "conditions": "Paramount+ Essential (with ads) included free with Walmart+ membership. Can switch to Peacock every 90 days.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "instacart_plus_peacock",
+    "name": "Instacart+ with Peacock Premium",
+    "type": "bundle",
+    "included_services": ["instacart_plus", "peacock"],
+    "included_tiers": {
+      "instacart_plus": "Annual",
+      "peacock": "Premium (With Ads)"
+    },
+    "monthlyPrice": 9.99,
+    "individualMonthlyTotal": 20.98,
+    "monthlySavings": 10.99,
+    "conditions": "Peacock Premium (with ads) included free with Instacart+ membership.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "spotify_student_hulu",
+    "name": "Spotify Student with Hulu",
+    "type": "bundle",
+    "included_services": ["spotify", "hulu"],
+    "included_tiers": {
+      "spotify": "Student",
+      "hulu": "Hulu (With Ads)"
+    },
+    "monthlyPrice": 6.99,
+    "individualMonthlyTotal": 18.98,
+    "monthlySavings": 11.99,
+    "conditions": "Must be enrolled at accredited US college/university. Verified via SheerID. Hulu ad-supported plan included.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amex_platinum_digital_entertainment",
+    "name": "Amex Platinum — Digital Entertainment Credit",
+    "type": "card_perk",
+    "card": "American Express Platinum Card",
+    "annualFee": 895.00,
+    "creditAmount": 25.00,
+    "creditFrequency": "monthly",
+    "annualCreditTotal": 300.00,
+    "eligible_services": ["disney_plus", "hulu", "espn_plus", "paramount_plus", "peacock", "nyt", "wsj", "youtube_premium", "youtube_tv"],
+    "conditions": "Up to $25/month statement credit. Must pay the streaming service directly. Enrollment required. Combined credit across all eligible services (not $25 each).",
+    "notes": "Best strategy: stack with Disney bundle or use for YouTube TV to maximize the $25 credit. Also includes $12.95/mo Walmart+ credit (which gives Paramount+ or Peacock free).",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amex_platinum_walmart_plus",
+    "name": "Amex Platinum — Walmart+ Credit",
+    "type": "card_perk",
+    "card": "American Express Platinum Card",
+    "annualFee": 895.00,
+    "creditAmount": 12.95,
+    "creditFrequency": "monthly",
+    "annualCreditTotal": 155.40,
+    "eligible_services": ["walmart_plus"],
+    "conditions": "Up to $12.95/month statement credit for Walmart+ membership. Enrollment required. Walmart+ includes Paramount+ Essential or Peacock free.",
+    "notes": "Stacks with the digital entertainment credit. Effective free Walmart+ membership which includes free Paramount+ or Peacock.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "chase_sapphire_reserve_apple",
+    "name": "Chase Sapphire Reserve — Apple Music & Apple TV+",
+    "type": "card_perk",
+    "card": "Chase Sapphire Reserve",
+    "annualFee": 795.00,
+    "creditAmount": null,
+    "creditFrequency": null,
+    "annualCreditTotal": 250.00,
+    "eligible_services": ["apple_music", "apple_tv_plus"],
+    "conditions": "Complimentary Apple Music and Apple TV+ subscriptions. Activate through card benefits hub. Valid through June 22, 2027.",
+    "notes": "No statement credit needed — subscriptions are directly covered. $250/year value. Saves ~$20.98/month.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amex_blue_cash_everyday_disney",
+    "name": "Amex Blue Cash Everyday — Disney Streaming Credit",
+    "type": "card_perk",
+    "card": "American Express Blue Cash Everyday",
+    "annualFee": 0,
+    "creditAmount": 7.00,
+    "creditFrequency": "monthly",
+    "annualCreditTotal": 84.00,
+    "eligible_services": ["disney_plus", "hulu", "espn_plus"],
+    "conditions": "Up to $7/month statement credit for Disney streaming purchases (DisneyPlus.com, Hulu.com, or Stream.ESPN.com). Enrollment required. Auto-renewal required.",
+    "notes": "No annual fee card. Great for covering a Disney+ Basic or partial Hulu cost. Good starter card perk.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amex_blue_cash_preferred_disney",
+    "name": "Amex Blue Cash Preferred — Disney Streaming Credit",
+    "type": "card_perk",
+    "card": "American Express Blue Cash Preferred",
+    "annualFee": 95.00,
+    "creditAmount": 10.00,
+    "creditFrequency": "monthly",
+    "annualCreditTotal": 120.00,
+    "eligible_services": ["disney_plus", "hulu", "espn_plus"],
+    "conditions": "Up to $10/month statement credit for Disney streaming. 6% cash back on select US streaming services. Enrollment required.",
+    "notes": "Covers Disney+ Basic with room to spare, or significant offset on Hulu. Plus 6% cash back on all streaming spend is excellent.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "mastercard_peacock",
+    "name": "Mastercard — Peacock Credit",
+    "type": "card_perk",
+    "card": "Mastercard (World / World Elite / World Legend)",
+    "annualFee": null,
+    "creditAmount": null,
+    "creditFrequency": "monthly",
+    "annualCreditTotal": null,
+    "eligible_services": ["peacock"],
+    "conditions": "World cards: $3/mo credit toward Peacock Premium. World Elite cards: $5/mo credit toward Peacock Premium Plus. World Legend cards: $5/mo credit toward Peacock Premium Plus.",
+    "notes": "Check if your Mastercard qualifies — many premium bank cards are World Elite. Could make Peacock Premium nearly free.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "us_bank_cash_plus_streaming",
+    "name": "U.S. Bank Cash+® Visa — 5% Streaming Category",
+    "type": "card_perk",
+    "card": "U.S. Bank Cash+ Visa Signature",
+    "annualFee": 0,
+    "creditAmount": null,
+    "creditFrequency": null,
+    "annualCreditTotal": null,
+    "eligible_services": [],
+    "conditions": "Choose streaming as one of your 5% cash back categories. Earn 5% back on up to $2,000 in combined eligible purchases per quarter. Covers Netflix, Hulu, Disney+, Spotify, and most major streaming services.",
+    "notes": "Not a direct credit but 5% cash back on streaming can add up. No annual fee. Max $100/quarter in streaming cash back.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "capital_one_savor_streaming",
+    "name": "Capital One Savor — 3% Streaming Cash Back",
+    "type": "card_perk",
+    "card": "Capital One Savor Cash Rewards",
+    "annualFee": 95.00,
+    "creditAmount": null,
+    "creditFrequency": null,
+    "annualCreditTotal": null,
+    "eligible_services": [],
+    "conditions": "4% cash back on entertainment (including streaming services). No cap on cash back. Also 4% on dining, 3% at grocery stores.",
+    "notes": "Ongoing 4% back on all streaming spend without a cap. Best for heavy entertainment spenders.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "capital_one_savorone_streaming",
+    "name": "Capital One SavorOne — 3% Streaming Cash Back",
+    "type": "card_perk",
+    "card": "Capital One SavorOne Cash Rewards",
+    "annualFee": 0,
+    "creditAmount": null,
+    "creditFrequency": null,
+    "annualCreditTotal": null,
+    "eligible_services": [],
+    "conditions": "3% cash back on entertainment (including streaming services). No cap. Also 3% on dining, grocery, and popular streaming services.",
+    "notes": "No annual fee version of the Savor. 3% back on all streaming is solid for a free card.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "verizon_plus_play",
+    "name": "Verizon +play — Streaming Discounts",
+    "type": "bundle",
+    "included_services": ["netflix", "max", "disney_plus", "hulu", "espn_plus"],
+    "monthlyPrice": null,
+    "conditions": "Verizon wireless/home customers get discounts on streaming bundles. Netflix & Max bundle (with ads) from $10/mo. Disney+/Hulu/ESPN+ bundles available. Perks vary by Verizon plan tier.",
+    "notes": "Savings vary by plan. myPlan customers can add streaming perks for $10/mo each. Check current Verizon plan for eligible perks.",
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "tmobile_netflix",
+    "name": "T-Mobile — Netflix On Us",
+    "type": "bundle",
+    "included_services": ["netflix"],
+    "monthlyPrice": null,
+    "conditions": "Go5G Plus and Go5G Next plans include Netflix Standard (2-screen) at no extra cost. Go5G customers get Netflix Basic with Ads. Must have 2+ lines.",
+    "notes": "One of the most valuable wireless perks. Netflix Standard alone is worth $18/mo. Requires qualifying T-Mobile plan with 2+ lines.",
+    "lastVerified": "2026-03-24"
+  }
+]
