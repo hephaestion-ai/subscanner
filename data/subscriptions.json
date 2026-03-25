@@ -1,0 +1,1617 @@
+[
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "category": "video_streaming",
+    "website": "https://www.netflix.com",
+    "plans": [
+      {
+        "tier": "Standard with Ads",
+        "monthlyPrice": 8.00,
+        "annualPrice": null,
+        "features": ["1080p", "2 simultaneous streams", "Ad-supported"]
+      },
+      {
+        "tier": "Standard",
+        "monthlyPrice": 18.00,
+        "annualPrice": null,
+        "features": ["1080p", "2 simultaneous streams", "Ad-free", "Downloads on 2 devices"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 25.00,
+        "annualPrice": null,
+        "features": ["4K UHD + HDR", "4 simultaneous streams", "Ad-free", "Downloads on 6 devices", "Spatial audio"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "hulu",
+    "name": "Hulu",
+    "category": "video_streaming",
+    "website": "https://www.hulu.com",
+    "plans": [
+      {
+        "tier": "Hulu (With Ads)",
+        "monthlyPrice": 11.99,
+        "annualPrice": 95.88,
+        "features": ["Ad-supported", "Full Hulu library", "2 simultaneous streams"]
+      },
+      {
+        "tier": "Hulu (No Ads)",
+        "monthlyPrice": 18.99,
+        "annualPrice": 155.88,
+        "features": ["Ad-free", "Full Hulu library", "2 simultaneous streams", "Downloads"]
+      },
+      {
+        "tier": "Hulu + Live TV (With Ads)",
+        "monthlyPrice": 82.99,
+        "annualPrice": null,
+        "features": ["Ad-supported on-demand", "90+ live channels", "Unlimited DVR", "2 simultaneous streams"]
+      },
+      {
+        "tier": "Hulu + Live TV (No Ads)",
+        "monthlyPrice": 95.99,
+        "annualPrice": null,
+        "features": ["Ad-free on-demand", "90+ live channels", "Unlimited DVR", "2 simultaneous streams"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "disney_plus",
+    "name": "Disney+",
+    "category": "video_streaming",
+    "website": "https://www.disneyplus.com",
+    "plans": [
+      {
+        "tier": "Basic (With Ads)",
+        "monthlyPrice": 9.99,
+        "annualPrice": 99.99,
+        "features": ["1080p", "2 simultaneous streams", "Ad-supported"]
+      },
+      {
+        "tier": "Premium (No Ads)",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.99,
+        "features": ["4K UHD + HDR", "4 simultaneous streams", "Ad-free", "Downloads", "Dolby Atmos"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "max",
+    "name": "Max (HBO)",
+    "category": "video_streaming",
+    "website": "https://www.max.com",
+    "plans": [
+      {
+        "tier": "With Ads",
+        "monthlyPrice": 10.99,
+        "annualPrice": 109.99,
+        "features": ["1080p", "2 simultaneous streams", "Ad-supported"]
+      },
+      {
+        "tier": "Ad-Free",
+        "monthlyPrice": 17.99,
+        "annualPrice": 179.99,
+        "features": ["1080p", "2 simultaneous streams", "Ad-free", "Downloads on 30 devices"]
+      },
+      {
+        "tier": "Ultimate Ad-Free",
+        "monthlyPrice": 21.99,
+        "annualPrice": 219.99,
+        "features": ["4K UHD + HDR", "4 simultaneous streams", "Ad-free", "Downloads on 100 devices", "Dolby Atmos"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "paramount_plus",
+    "name": "Paramount+",
+    "category": "video_streaming",
+    "website": "https://www.paramountplus.com",
+    "plans": [
+      {
+        "tier": "Essential (With Ads)",
+        "monthlyPrice": 8.99,
+        "annualPrice": 89.99,
+        "features": ["Ad-supported (limited)", "Live NFL on CBS", "No downloads"]
+      },
+      {
+        "tier": "Premium (No Ads)",
+        "monthlyPrice": 13.99,
+        "annualPrice": 139.99,
+        "features": ["Ad-free on-demand", "Live NFL on CBS", "Downloads", "4K content", "Showtime included"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "peacock",
+    "name": "Peacock",
+    "category": "video_streaming",
+    "website": "https://www.peacocktv.com",
+    "plans": [
+      {
+        "tier": "Peacock Select",
+        "monthlyPrice": 7.99,
+        "annualPrice": 79.99,
+        "features": ["Ad-supported", "Limited library", "2 simultaneous streams"]
+      },
+      {
+        "tier": "Premium (With Ads)",
+        "monthlyPrice": 10.99,
+        "annualPrice": 109.99,
+        "features": ["Ad-supported", "Full library", "3 simultaneous streams", "Live sports"]
+      },
+      {
+        "tier": "Premium Plus (No Ads)",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.99,
+        "features": ["Ad-free", "Full library", "3 simultaneous streams", "Downloads", "Live sports"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_tv_plus",
+    "name": "Apple TV+",
+    "category": "video_streaming",
+    "website": "https://tv.apple.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 9.99,
+        "annualPrice": 99.00,
+        "features": ["4K UHD + HDR", "6 simultaneous streams", "Ad-free", "Family Sharing (up to 6)", "Dolby Atmos"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amazon_prime_video",
+    "name": "Amazon Prime Video",
+    "category": "video_streaming",
+    "website": "https://www.amazon.com/primevideo",
+    "plans": [
+      {
+        "tier": "Prime Video Only",
+        "monthlyPrice": 8.99,
+        "annualPrice": null,
+        "features": ["Ad-supported", "Prime Video library", "3 simultaneous streams"]
+      },
+      {
+        "tier": "Amazon Prime (includes Video)",
+        "monthlyPrice": 14.99,
+        "annualPrice": 149.00,
+        "features": ["Ad-supported video", "Free shipping", "Prime Music", "Prime Reading", "Prime Gaming"]
+      },
+      {
+        "tier": "Ad-Free Add-on",
+        "monthlyPrice": 2.99,
+        "annualPrice": null,
+        "features": ["Removes ads from Prime Video (requires Prime subscription)"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "youtube_premium",
+    "name": "YouTube Premium",
+    "category": "video_streaming",
+    "website": "https://www.youtube.com/premium",
+    "plans": [
+      {
+        "tier": "Individual",
+        "monthlyPrice": 13.99,
+        "annualPrice": 139.99,
+        "features": ["Ad-free YouTube", "Background play", "YouTube Music Premium included", "Downloads"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 22.99,
+        "annualPrice": 229.99,
+        "features": ["Ad-free YouTube", "Up to 5 family members", "YouTube Music Premium included", "Background play"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 7.99,
+        "annualPrice": null,
+        "features": ["Ad-free YouTube", "Background play", "YouTube Music Premium included", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "youtube_tv",
+    "name": "YouTube TV",
+    "category": "live_tv",
+    "website": "https://tv.youtube.com",
+    "plans": [
+      {
+        "tier": "Base Plan",
+        "monthlyPrice": 82.99,
+        "annualPrice": null,
+        "features": ["100+ live channels", "Unlimited DVR", "3 simultaneous streams", "6 accounts per household"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "espn_plus",
+    "name": "ESPN+",
+    "category": "sports_streaming",
+    "website": "https://plus.espn.com",
+    "plans": [
+      {
+        "tier": "ESPN+ (With Ads)",
+        "monthlyPrice": 12.99,
+        "annualPrice": 129.99,
+        "features": ["Live sports", "ESPN originals", "PPV events (extra cost)", "Fantasy tools"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "espn_unlimited",
+    "name": "ESPN Unlimited",
+    "category": "sports_streaming",
+    "website": "https://plus.espn.com",
+    "plans": [
+      {
+        "tier": "ESPN Unlimited (With Ads)",
+        "monthlyPrice": 29.99,
+        "annualPrice": 299.99,
+        "features": ["Everything in ESPN+", "ESPN flagship network live", "ESPN2", "ESPNU", "SEC Network", "ACC Network"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "fubo",
+    "name": "Fubo",
+    "category": "live_tv",
+    "website": "https://www.fubo.tv",
+    "plans": [
+      {
+        "tier": "Essential",
+        "monthlyPrice": 79.99,
+        "annualPrice": null,
+        "features": ["180+ channels", "1000 hrs DVR", "Sports-focused", "3 simultaneous streams"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 89.99,
+        "annualPrice": null,
+        "features": ["180+ channels", "Unlimited DVR", "10 simultaneous streams"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "sling_tv",
+    "name": "Sling TV",
+    "category": "live_tv",
+    "website": "https://www.sling.com",
+    "plans": [
+      {
+        "tier": "Orange",
+        "monthlyPrice": 45.99,
+        "annualPrice": null,
+        "features": ["35+ channels", "ESPN, Disney Channel", "1 simultaneous stream", "50 hrs DVR"]
+      },
+      {
+        "tier": "Blue",
+        "monthlyPrice": 45.99,
+        "annualPrice": null,
+        "features": ["45+ channels", "Fox, NBC, Bravo", "3 simultaneous streams", "50 hrs DVR"]
+      },
+      {
+        "tier": "Orange + Blue",
+        "monthlyPrice": 65.99,
+        "annualPrice": null,
+        "features": ["50+ channels", "4 simultaneous streams", "50 hrs DVR"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "music_streaming",
+    "website": "https://www.spotify.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Ad-supported", "Shuffle play", "Limited skips"]
+      },
+      {
+        "tier": "Individual",
+        "monthlyPrice": 12.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "Unlimited skips", "Downloads", "High quality audio"]
+      },
+      {
+        "tier": "Duo",
+        "monthlyPrice": 17.99,
+        "annualPrice": null,
+        "features": ["2 accounts", "Ad-free", "Duo Mix playlist"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 20.99,
+        "annualPrice": null,
+        "features": ["Up to 6 accounts", "Ad-free", "Family Mix", "Explicit content filter"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 6.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "Hulu (With Ads) included", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_music",
+    "name": "Apple Music",
+    "category": "music_streaming",
+    "website": "https://www.apple.com/apple-music",
+    "plans": [
+      {
+        "tier": "Voice",
+        "monthlyPrice": 4.99,
+        "annualPrice": null,
+        "features": ["Siri-only access", "Full catalog", "No spatial audio"]
+      },
+      {
+        "tier": "Individual",
+        "monthlyPrice": 10.99,
+        "annualPrice": 109.00,
+        "features": ["Ad-free", "Lossless audio", "Spatial Audio with Dolby Atmos", "100M+ songs"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.00,
+        "features": ["Up to 6 accounts", "Ad-free", "Lossless audio", "Spatial Audio"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 5.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "Apple TV+ included", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "youtube_music",
+    "name": "YouTube Music",
+    "category": "music_streaming",
+    "website": "https://music.youtube.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Ad-supported", "No background play", "No downloads"]
+      },
+      {
+        "tier": "Individual",
+        "monthlyPrice": 10.99,
+        "annualPrice": 109.99,
+        "features": ["Ad-free", "Background play", "Downloads", "High quality audio"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.99,
+        "features": ["Up to 5 family members", "Ad-free", "Background play"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 5.49,
+        "annualPrice": null,
+        "features": ["Ad-free", "Background play", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal",
+    "category": "music_streaming",
+    "website": "https://tidal.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Ad-supported", "Limited skips", "Standard quality"]
+      },
+      {
+        "tier": "Individual",
+        "monthlyPrice": 10.99,
+        "annualPrice": 109.99,
+        "features": ["Ad-free", "HiRes FLAC", "Dolby Atmos", "Sony 360 Reality Audio"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.99,
+        "features": ["Up to 6 accounts", "HiRes FLAC", "Dolby Atmos"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 5.49,
+        "annualPrice": null,
+        "features": ["Ad-free", "HiRes FLAC", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "amazon_music",
+    "name": "Amazon Music Unlimited",
+    "category": "music_streaming",
+    "website": "https://music.amazon.com",
+    "plans": [
+      {
+        "tier": "Individual",
+        "monthlyPrice": 10.99,
+        "annualPrice": 99.00,
+        "features": ["Ad-free", "100M+ songs", "Lossless HD audio", "Spatial Audio"]
+      },
+      {
+        "tier": "Individual (Prime member)",
+        "monthlyPrice": 9.99,
+        "annualPrice": 89.00,
+        "features": ["Ad-free", "100M+ songs", "Lossless HD audio", "Discounted for Prime members"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 16.99,
+        "annualPrice": 169.00,
+        "features": ["Up to 6 accounts", "Ad-free", "Lossless HD audio"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": 5.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "pandora",
+    "name": "Pandora",
+    "category": "music_streaming",
+    "website": "https://www.pandora.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Ad-supported", "Personalized stations", "Limited skips"]
+      },
+      {
+        "tier": "Pandora Plus",
+        "monthlyPrice": 5.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "Unlimited skips", "Offline stations", "Higher quality audio"]
+      },
+      {
+        "tier": "Pandora Premium",
+        "monthlyPrice": 11.99,
+        "annualPrice": null,
+        "features": ["Ad-free", "On-demand playback", "Downloads", "Unlimited skips"]
+      },
+      {
+        "tier": "Pandora Premium Family",
+        "monthlyPrice": 17.99,
+        "annualPrice": null,
+        "features": ["Up to 6 accounts", "On-demand playback", "Downloads"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "category": "audiobooks",
+    "website": "https://www.audible.com",
+    "plans": [
+      {
+        "tier": "Plus",
+        "monthlyPrice": 7.95,
+        "annualPrice": null,
+        "features": ["Audible Plus catalog (thousands of titles)", "No credits"]
+      },
+      {
+        "tier": "Premium Plus (1 Credit)",
+        "monthlyPrice": 14.95,
+        "annualPrice": 149.50,
+        "features": ["Audible Plus catalog", "1 credit/month for any title", "30% off additional purchases"]
+      },
+      {
+        "tier": "Premium Plus (2 Credits)",
+        "monthlyPrice": 22.95,
+        "annualPrice": null,
+        "features": ["Audible Plus catalog", "2 credits/month", "30% off additional purchases"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "kindle_unlimited",
+    "name": "Kindle Unlimited",
+    "category": "reading",
+    "website": "https://www.amazon.com/kindle-unlimited",
+    "plans": [
+      {
+        "tier": "Standard",
+        "monthlyPrice": 11.99,
+        "annualPrice": null,
+        "features": ["4M+ titles", "Unlimited reading", "Audiobooks included", "Up to 20 titles at once"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "icloud_plus",
+    "name": "iCloud+",
+    "category": "cloud_storage",
+    "website": "https://www.apple.com/icloud",
+    "plans": [
+      {
+        "tier": "50 GB",
+        "monthlyPrice": 0.99,
+        "annualPrice": null,
+        "features": ["50 GB storage", "iCloud Private Relay", "Hide My Email", "HomeKit Secure Video (1 camera)"]
+      },
+      {
+        "tier": "200 GB",
+        "monthlyPrice": 2.99,
+        "annualPrice": null,
+        "features": ["200 GB storage", "Family Sharing (up to 5)", "HomeKit Secure Video (5 cameras)"]
+      },
+      {
+        "tier": "2 TB",
+        "monthlyPrice": 9.99,
+        "annualPrice": null,
+        "features": ["2 TB storage", "Family Sharing (up to 5)", "HomeKit Secure Video (unlimited cameras)"]
+      },
+      {
+        "tier": "6 TB",
+        "monthlyPrice": 29.99,
+        "annualPrice": null,
+        "features": ["6 TB storage", "Family Sharing (up to 5)", "HomeKit Secure Video (unlimited cameras)"]
+      },
+      {
+        "tier": "12 TB",
+        "monthlyPrice": 59.99,
+        "annualPrice": null,
+        "features": ["12 TB storage", "Family Sharing (up to 5)", "HomeKit Secure Video (unlimited cameras)"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "google_one",
+    "name": "Google One",
+    "category": "cloud_storage",
+    "website": "https://one.google.com",
+    "plans": [
+      {
+        "tier": "100 GB",
+        "monthlyPrice": 1.99,
+        "annualPrice": 19.99,
+        "features": ["100 GB storage", "Google Photos editing", "VPN", "Share with up to 5 members"]
+      },
+      {
+        "tier": "200 GB",
+        "monthlyPrice": 2.99,
+        "annualPrice": 29.99,
+        "features": ["200 GB storage", "Google Photos editing", "VPN", "Share with up to 5 members"]
+      },
+      {
+        "tier": "2 TB",
+        "monthlyPrice": 9.99,
+        "annualPrice": 99.99,
+        "features": ["2 TB storage", "Google Photos editing", "VPN", "Share with up to 5 members"]
+      },
+      {
+        "tier": "AI Premium (2 TB)",
+        "monthlyPrice": 19.99,
+        "annualPrice": null,
+        "features": ["2 TB storage", "Gemini Advanced", "Gemini in Gmail/Docs", "NotebookLM Plus"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "cloud_storage",
+    "website": "https://www.dropbox.com",
+    "plans": [
+      {
+        "tier": "Plus",
+        "monthlyPrice": 11.99,
+        "annualPrice": 119.88,
+        "features": ["2 TB storage", "Smart Sync", "Remote device wipe", "Dropbox Passwords"]
+      },
+      {
+        "tier": "Essentials",
+        "monthlyPrice": 22.00,
+        "annualPrice": 220.00,
+        "features": ["3 TB storage", "Send & track files", "PDF editing", "Branding"]
+      },
+      {
+        "tier": "Business",
+        "monthlyPrice": 20.00,
+        "annualPrice": 216.00,
+        "features": ["9 TB (3+ users)", "Admin tools", "Audit logs", "SSO integration"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "microsoft_365",
+    "name": "Microsoft 365",
+    "category": "productivity",
+    "website": "https://www.microsoft.com/microsoft-365",
+    "plans": [
+      {
+        "tier": "Personal",
+        "monthlyPrice": 9.99,
+        "annualPrice": 99.99,
+        "features": ["1 TB OneDrive", "Word/Excel/PowerPoint/Outlook", "1 user", "Microsoft Copilot"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": 12.99,
+        "annualPrice": 129.99,
+        "features": ["1 TB OneDrive per person", "Up to 6 users", "Word/Excel/PowerPoint/Outlook", "Microsoft Copilot"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "nyt",
+    "name": "The New York Times",
+    "category": "news",
+    "website": "https://www.nytimes.com",
+    "plans": [
+      {
+        "tier": "Basic Digital",
+        "monthlyPrice": 17.00,
+        "annualPrice": null,
+        "features": ["Unlimited articles", "NYTimes app"]
+      },
+      {
+        "tier": "All Access",
+        "monthlyPrice": 25.00,
+        "annualPrice": null,
+        "features": ["Unlimited articles", "NYT Cooking", "NYT Games (Wordle)", "NYT Wirecutter", "NYT Athletic"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "wsj",
+    "name": "The Wall Street Journal",
+    "category": "news",
+    "website": "https://www.wsj.com",
+    "plans": [
+      {
+        "tier": "Digital",
+        "monthlyPrice": 39.99,
+        "annualPrice": 479.88,
+        "features": ["Unlimited articles", "WSJ app", "Newsletters", "Market data"]
+      },
+      {
+        "tier": "Print + Digital",
+        "monthlyPrice": 52.99,
+        "annualPrice": null,
+        "features": ["Unlimited articles", "Print newspaper delivery", "WSJ app"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "wapo",
+    "name": "The Washington Post",
+    "category": "news",
+    "website": "https://www.washingtonpost.com",
+    "plans": [
+      {
+        "tier": "Digital",
+        "monthlyPrice": 14.00,
+        "annualPrice": null,
+        "features": ["Unlimited articles", "WaPo app", "Newsletters"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 20.00,
+        "annualPrice": null,
+        "features": ["Unlimited articles", "Ad-light experience", "Premium newsletters", "Commenting"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "the_athletic",
+    "name": "The Athletic",
+    "category": "news",
+    "website": "https://theathletic.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 11.99,
+        "annualPrice": 95.88,
+        "features": ["Ad-free sports coverage", "Local team coverage", "Podcasts", "Live game updates"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_news_plus",
+    "name": "Apple News+",
+    "category": "news",
+    "website": "https://www.apple.com/apple-news",
+    "plans": [
+      {
+        "tier": "Standard",
+        "monthlyPrice": 12.99,
+        "annualPrice": null,
+        "features": ["Hundreds of magazines", "Premium newspapers", "Audio stories", "Family Sharing (up to 6)"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "nordvpn",
+    "name": "NordVPN",
+    "category": "vpn",
+    "website": "https://nordvpn.com",
+    "plans": [
+      {
+        "tier": "Basic (Monthly)",
+        "monthlyPrice": 12.99,
+        "annualPrice": null,
+        "features": ["VPN only", "10 devices", "6300+ servers"]
+      },
+      {
+        "tier": "Basic (1-Year)",
+        "monthlyPrice": 4.59,
+        "annualPrice": 55.08,
+        "features": ["VPN only", "10 devices", "6300+ servers"]
+      },
+      {
+        "tier": "Plus (1-Year)",
+        "monthlyPrice": 5.49,
+        "annualPrice": 65.88,
+        "features": ["VPN", "Password manager", "Data breach scanner"]
+      },
+      {
+        "tier": "Complete (1-Year)",
+        "monthlyPrice": 6.99,
+        "annualPrice": 83.88,
+        "features": ["VPN", "Password manager", "1 TB encrypted cloud storage"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "expressvpn",
+    "name": "ExpressVPN",
+    "category": "vpn",
+    "website": "https://www.expressvpn.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 12.95,
+        "annualPrice": null,
+        "features": ["VPN", "8 devices", "105 countries", "Lightway protocol"]
+      },
+      {
+        "tier": "6-Month",
+        "monthlyPrice": 9.99,
+        "annualPrice": null,
+        "features": ["VPN", "8 devices", "105 countries"]
+      },
+      {
+        "tier": "1-Year",
+        "monthlyPrice": 6.67,
+        "annualPrice": 80.04,
+        "features": ["VPN", "8 devices", "105 countries", "3 months free"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark",
+    "category": "vpn",
+    "website": "https://surfshark.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 15.45,
+        "annualPrice": null,
+        "features": ["VPN", "Unlimited devices", "3200+ servers"]
+      },
+      {
+        "tier": "1-Year",
+        "monthlyPrice": 3.19,
+        "annualPrice": 38.28,
+        "features": ["VPN", "Unlimited devices", "3200+ servers"]
+      },
+      {
+        "tier": "2-Year",
+        "monthlyPrice": 2.29,
+        "annualPrice": null,
+        "features": ["VPN", "Unlimited devices", "3200+ servers", "+3 months free"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "category": "password_manager",
+    "website": "https://1password.com",
+    "plans": [
+      {
+        "tier": "Individual",
+        "monthlyPrice": 2.99,
+        "annualPrice": 35.88,
+        "features": ["Unlimited passwords", "1 GB document storage", "Cross-platform", "Watchtower alerts"]
+      },
+      {
+        "tier": "Families",
+        "monthlyPrice": 4.99,
+        "annualPrice": 59.88,
+        "features": ["Up to 5 members", "Shared vaults", "Account recovery", "Guest sharing"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "bitwarden",
+    "name": "Bitwarden",
+    "category": "password_manager",
+    "website": "https://bitwarden.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Unlimited passwords", "Cross-platform", "Basic 2FA"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 0.83,
+        "annualPrice": 10.00,
+        "features": ["Unlimited passwords", "1 GB file storage", "Advanced 2FA (YubiKey)", "Vault health reports"]
+      },
+      {
+        "tier": "Families",
+        "monthlyPrice": 3.33,
+        "annualPrice": 40.00,
+        "features": ["Up to 6 users", "Shared collections", "All Premium features"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "lastpass",
+    "name": "LastPass",
+    "category": "password_manager",
+    "website": "https://www.lastpass.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Unlimited passwords", "1 device type only"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 3.00,
+        "annualPrice": 36.00,
+        "features": ["Cross-platform", "1 GB encrypted storage", "Dark web monitoring", "Priority support"]
+      },
+      {
+        "tier": "Families",
+        "monthlyPrice": 4.00,
+        "annualPrice": 48.00,
+        "features": ["Up to 6 users", "Shared folders", "Family manager dashboard"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "peloton",
+    "name": "Peloton",
+    "category": "fitness",
+    "website": "https://www.onepeloton.com",
+    "plans": [
+      {
+        "tier": "App Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Limited classes", "3 classes/month from full catalog"]
+      },
+      {
+        "tier": "App One",
+        "monthlyPrice": 12.99,
+        "annualPrice": null,
+        "features": ["Unlimited app classes", "No equipment integration", "1 user"]
+      },
+      {
+        "tier": "App+",
+        "monthlyPrice": 24.99,
+        "annualPrice": null,
+        "features": ["Unlimited app classes", "Cadence & resistance tracking with bike", "Up to 3 users"]
+      },
+      {
+        "tier": "All-Access",
+        "monthlyPrice": 44.00,
+        "annualPrice": null,
+        "features": ["Full equipment integration", "Unlimited users on device", "Leaderboard", "Scenic rides"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "strava",
+    "name": "Strava",
+    "category": "fitness",
+    "website": "https://www.strava.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Activity tracking", "Social feed", "Club membership"]
+      },
+      {
+        "tier": "Subscriber",
+        "monthlyPrice": 11.99,
+        "annualPrice": 79.99,
+        "features": ["Route builder", "Training log", "Live segments", "Beacon safety", "Heatmaps"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "planet_fitness",
+    "name": "Planet Fitness",
+    "category": "fitness",
+    "website": "https://www.planetfitness.com",
+    "plans": [
+      {
+        "tier": "Classic",
+        "monthlyPrice": 15.00,
+        "annualPrice": null,
+        "features": ["Single club access", "Free fitness training", "Free Wi-Fi"]
+      },
+      {
+        "tier": "PF Black Card",
+        "monthlyPrice": 29.99,
+        "annualPrice": null,
+        "features": ["All-club access", "Guest privileges", "Massage chairs", "Tanning", "50% off drinks"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "hellofresh",
+    "name": "HelloFresh",
+    "category": "meal_kit",
+    "website": "https://www.hellofresh.com",
+    "plans": [
+      {
+        "tier": "2 People / 3 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["6 meals/week", "~$9.99/serving", "~$59.94/week + $10.99 shipping"],
+        "weeklyPrice": 70.93
+      },
+      {
+        "tier": "2 People / 5 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["10 meals/week", "~$8.99/serving", "~$89.90/week + $10.99 shipping"],
+        "weeklyPrice": 100.89
+      },
+      {
+        "tier": "4 People / 3 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["12 meals/week", "~$8.49/serving", "~$101.88/week + $10.99 shipping"],
+        "weeklyPrice": 112.87
+      },
+      {
+        "tier": "4 People / 5 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["20 meals/week", "~$7.99/serving", "~$159.80/week + $10.99 shipping"],
+        "weeklyPrice": 170.79
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "blue_apron",
+    "name": "Blue Apron",
+    "category": "meal_kit",
+    "website": "https://www.blueapron.com",
+    "plans": [
+      {
+        "tier": "2 Servings / 2 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["4 servings/week", "~$11.99/serving", "~$47.96/week + $10.99 shipping"],
+        "weeklyPrice": 58.95
+      },
+      {
+        "tier": "2 Servings / 3 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["6 servings/week", "~$9.99/serving", "~$59.94/week + $10.99 shipping"],
+        "weeklyPrice": 70.93
+      },
+      {
+        "tier": "4 Servings / 3 Recipes",
+        "monthlyPrice": null,
+        "annualPrice": null,
+        "features": ["12 servings/week", "~$8.99/serving", "~$107.88/week + $10.99 shipping"],
+        "weeklyPrice": 118.87
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "chatgpt_plus",
+    "name": "ChatGPT Plus",
+    "category": "ai_tools",
+    "website": "https://chat.openai.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Limited GPT-4o access", "Standard speed"]
+      },
+      {
+        "tier": "Plus",
+        "monthlyPrice": 20.00,
+        "annualPrice": null,
+        "features": ["GPT-4o", "GPT-4o mini", "DALL·E", "Advanced data analysis", "Plugins", "Priority access"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 200.00,
+        "annualPrice": null,
+        "features": ["Unlimited GPT-4o", "o1 pro mode", "Unlimited Advanced Voice", "Priority capacity"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "claude_pro",
+    "name": "Claude Pro",
+    "category": "ai_tools",
+    "website": "https://claude.ai",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Limited Claude Sonnet access"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 20.00,
+        "annualPrice": null,
+        "features": ["5x more usage", "Claude Opus/Sonnet", "Priority access", "Projects"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "github_copilot",
+    "name": "GitHub Copilot",
+    "category": "ai_tools",
+    "website": "https://github.com/features/copilot",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["2000 completions/month", "50 chat messages/month", "VS Code & JetBrains"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 10.00,
+        "annualPrice": 100.00,
+        "features": ["Unlimited completions", "Unlimited chat", "CLI access", "Multi-model support"]
+      },
+      {
+        "tier": "Pro+",
+        "monthlyPrice": 39.00,
+        "annualPrice": null,
+        "features": ["Everything in Pro", "Claude Sonnet/Opus", "o3-mini", "Unlimited premium requests"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "ai_tools",
+    "website": "https://www.midjourney.com",
+    "plans": [
+      {
+        "tier": "Basic",
+        "monthlyPrice": 10.00,
+        "annualPrice": 96.00,
+        "features": ["200 generations/month", "3 concurrent fast jobs", "General commercial use"]
+      },
+      {
+        "tier": "Standard",
+        "monthlyPrice": 30.00,
+        "annualPrice": 288.00,
+        "features": ["15 hrs fast GPU/month", "Unlimited relaxed", "General commercial use"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 60.00,
+        "annualPrice": 576.00,
+        "features": ["30 hrs fast GPU/month", "Unlimited relaxed", "Stealth mode"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "adobe_creative_cloud",
+    "name": "Adobe Creative Cloud",
+    "category": "creative_tools",
+    "website": "https://www.adobe.com/creativecloud",
+    "plans": [
+      {
+        "tier": "Photography (20 GB)",
+        "monthlyPrice": 9.99,
+        "annualPrice": 119.88,
+        "features": ["Photoshop", "Lightroom", "20 GB cloud storage"]
+      },
+      {
+        "tier": "Photography (1 TB)",
+        "monthlyPrice": 19.99,
+        "annualPrice": 239.88,
+        "features": ["Photoshop", "Lightroom", "1 TB cloud storage"]
+      },
+      {
+        "tier": "Single App",
+        "monthlyPrice": 22.99,
+        "annualPrice": 263.88,
+        "features": ["Any one CC app", "100 GB cloud storage", "Adobe Fonts"]
+      },
+      {
+        "tier": "All Apps",
+        "monthlyPrice": 59.99,
+        "annualPrice": 659.88,
+        "features": ["20+ apps", "100 GB cloud storage", "Adobe Fonts", "Adobe Portfolio"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "creative_tools",
+    "website": "https://www.figma.com",
+    "plans": [
+      {
+        "tier": "Free (Starter)",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["3 Figma files", "3 FigJam files", "Unlimited personal files"]
+      },
+      {
+        "tier": "Professional",
+        "monthlyPrice": 15.00,
+        "annualPrice": 144.00,
+        "features": ["Unlimited files", "Team libraries", "Branching", "Dev mode"]
+      },
+      {
+        "tier": "Organization",
+        "monthlyPrice": 45.00,
+        "annualPrice": 540.00,
+        "features": ["Org-wide design systems", "SSO", "Private plugins", "Advanced analytics"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "creative_tools",
+    "website": "https://www.canva.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["250,000+ templates", "5 GB storage", "Basic AI tools"]
+      },
+      {
+        "tier": "Pro",
+        "monthlyPrice": 15.00,
+        "annualPrice": 119.99,
+        "features": ["100M+ stock photos", "1 TB storage", "Background remover", "Brand Kit", "Magic AI tools"]
+      },
+      {
+        "tier": "Teams",
+        "monthlyPrice": 10.00,
+        "annualPrice": 100.00,
+        "features": ["Per person pricing", "Brand controls", "Workflow approvals", "1 TB per person"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "productivity",
+    "website": "https://www.notion.so",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Unlimited pages", "7-day page history", "10 guest collaborators"]
+      },
+      {
+        "tier": "Plus",
+        "monthlyPrice": 12.00,
+        "annualPrice": 96.00,
+        "features": ["Unlimited file uploads", "30-day page history", "Unlimited guests"]
+      },
+      {
+        "tier": "Business",
+        "monthlyPrice": 18.00,
+        "annualPrice": 180.00,
+        "features": ["SAML SSO", "90-day page history", "Advanced permissions", "Bulk PDF export"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "walmart_plus",
+    "name": "Walmart+",
+    "category": "shopping",
+    "website": "https://www.walmart.com/plus",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 12.95,
+        "annualPrice": 98.00,
+        "features": ["Free delivery", "Fuel savings", "Paramount+ Essential included", "Scan & Go", "Early access to deals"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "costco",
+    "name": "Costco Membership",
+    "category": "shopping",
+    "website": "https://www.costco.com",
+    "plans": [
+      {
+        "tier": "Gold Star",
+        "monthlyPrice": null,
+        "annualPrice": 65.00,
+        "features": ["Warehouse access", "Costco.com access", "Costco Travel"]
+      },
+      {
+        "tier": "Executive",
+        "monthlyPrice": null,
+        "annualPrice": 130.00,
+        "features": ["2% annual reward (max $1,250)", "Warehouse access", "Extra discounts on services"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "instacart_plus",
+    "name": "Instacart+",
+    "category": "shopping",
+    "website": "https://www.instacart.com",
+    "plans": [
+      {
+        "tier": "Annual",
+        "monthlyPrice": 9.99,
+        "annualPrice": 99.00,
+        "features": ["Free delivery on $35+ orders", "Reduced service fees", "Credit back on pickup", "Peacock included"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane",
+    "category": "password_manager",
+    "website": "https://www.dashlane.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["25 passwords", "1 device", "Password generator"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 4.99,
+        "annualPrice": 59.88,
+        "features": ["Unlimited passwords", "Unlimited devices", "VPN", "Dark web monitoring"]
+      },
+      {
+        "tier": "Friends & Family",
+        "monthlyPrice": 7.49,
+        "annualPrice": 89.88,
+        "features": ["Up to 10 members", "Unlimited passwords", "VPN for plan manager"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_arcade",
+    "name": "Apple Arcade",
+    "category": "gaming",
+    "website": "https://www.apple.com/apple-arcade",
+    "plans": [
+      {
+        "tier": "Standard",
+        "monthlyPrice": 6.99,
+        "annualPrice": null,
+        "features": ["200+ games", "No ads or in-app purchases", "Family Sharing (up to 6)", "Cross-device play"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "xbox_game_pass",
+    "name": "Xbox Game Pass",
+    "category": "gaming",
+    "website": "https://www.xbox.com/game-pass",
+    "plans": [
+      {
+        "tier": "Core",
+        "monthlyPrice": 9.99,
+        "annualPrice": null,
+        "features": ["Online multiplayer", "25+ games", "Member deals"]
+      },
+      {
+        "tier": "Standard",
+        "monthlyPrice": 14.99,
+        "annualPrice": null,
+        "features": ["100s of games", "Online multiplayer", "Member deals"]
+      },
+      {
+        "tier": "Ultimate",
+        "monthlyPrice": 19.99,
+        "annualPrice": null,
+        "features": ["100s of games", "PC + Console + Cloud", "EA Play", "Day one releases", "Online multiplayer"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "playstation_plus",
+    "name": "PlayStation Plus",
+    "category": "gaming",
+    "website": "https://www.playstation.com/ps-plus",
+    "plans": [
+      {
+        "tier": "Essential",
+        "monthlyPrice": 9.99,
+        "annualPrice": 79.99,
+        "features": ["Online multiplayer", "2-3 monthly games", "Exclusive discounts"]
+      },
+      {
+        "tier": "Extra",
+        "monthlyPrice": 14.99,
+        "annualPrice": 134.99,
+        "features": ["Game catalog (400+)", "Ubisoft+ Classics", "All Essential benefits"]
+      },
+      {
+        "tier": "Premium",
+        "monthlyPrice": 17.99,
+        "annualPrice": 159.99,
+        "features": ["Game catalog", "Classics catalog", "Cloud streaming", "Game trials"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "nintendo_switch_online",
+    "name": "Nintendo Switch Online",
+    "category": "gaming",
+    "website": "https://www.nintendo.com/switch/online",
+    "plans": [
+      {
+        "tier": "Individual",
+        "monthlyPrice": 3.99,
+        "annualPrice": 19.99,
+        "features": ["Online play", "NES & SNES games", "Save data cloud backup"]
+      },
+      {
+        "tier": "Individual + Expansion Pack",
+        "monthlyPrice": null,
+        "annualPrice": 49.99,
+        "features": ["N64 & Sega Genesis games", "DLC included for select games", "All standard benefits"]
+      },
+      {
+        "tier": "Family (up to 8)",
+        "monthlyPrice": null,
+        "annualPrice": 34.99,
+        "features": ["Up to 8 accounts", "Online play", "NES & SNES games"]
+      },
+      {
+        "tier": "Family + Expansion Pack",
+        "monthlyPrice": null,
+        "annualPrice": 79.99,
+        "features": ["Up to 8 accounts", "N64 & Sega Genesis games", "DLC for select games"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "apple_fitness_plus",
+    "name": "Apple Fitness+",
+    "category": "fitness",
+    "website": "https://www.apple.com/apple-fitness-plus",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 9.99,
+        "annualPrice": 79.99,
+        "features": ["Unlimited workouts", "Custom plans", "Family Sharing (up to 6)", "Apple Watch metrics"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "calm",
+    "name": "Calm",
+    "category": "wellness",
+    "website": "https://www.calm.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 14.99,
+        "annualPrice": 69.99,
+        "features": ["Meditation", "Sleep stories", "Music", "Masterclasses", "Daily Calm"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": null,
+        "annualPrice": 99.99,
+        "features": ["Up to 6 accounts", "All Premium features"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "headspace",
+    "name": "Headspace",
+    "category": "wellness",
+    "website": "https://www.headspace.com",
+    "plans": [
+      {
+        "tier": "Monthly",
+        "monthlyPrice": 12.99,
+        "annualPrice": 69.99,
+        "features": ["500+ meditations", "Sleep content", "Focus music", "Mindful movement"]
+      },
+      {
+        "tier": "Family",
+        "monthlyPrice": null,
+        "annualPrice": 99.99,
+        "features": ["Up to 6 accounts", "All Premium features", "Kids content"]
+      },
+      {
+        "tier": "Student",
+        "monthlyPrice": null,
+        "annualPrice": 9.99,
+        "features": ["Full access", "Requires enrollment verification"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "crunchyroll",
+    "name": "Crunchyroll",
+    "category": "video_streaming",
+    "website": "https://www.crunchyroll.com",
+    "plans": [
+      {
+        "tier": "Free",
+        "monthlyPrice": 0,
+        "annualPrice": 0,
+        "features": ["Ad-supported", "Limited library"]
+      },
+      {
+        "tier": "Fan",
+        "monthlyPrice": 7.99,
+        "annualPrice": 79.99,
+        "features": ["Ad-free", "1 simultaneous stream", "Offline viewing"]
+      },
+      {
+        "tier": "Mega Fan",
+        "monthlyPrice": 11.99,
+        "annualPrice": 119.99,
+        "features": ["Ad-free", "4 simultaneous streams", "Offline viewing", "Member perks"]
+      },
+      {
+        "tier": "Ultimate Fan",
+        "monthlyPrice": 15.99,
+        "annualPrice": 159.99,
+        "features": ["Ad-free", "6 simultaneous streams", "Exclusive swag", "Annual member gift"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "discovery_plus",
+    "name": "Discovery+",
+    "category": "video_streaming",
+    "website": "https://www.discoveryplus.com",
+    "plans": [
+      {
+        "tier": "With Ads",
+        "monthlyPrice": 4.99,
+        "annualPrice": 49.99,
+        "features": ["Ad-supported", "Discovery, HGTV, Food Network, TLC content"]
+      },
+      {
+        "tier": "Ad-Free",
+        "monthlyPrice": 8.99,
+        "annualPrice": 89.99,
+        "features": ["Ad-free", "Downloads", "Discovery, HGTV, Food Network, TLC content"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  },
+  {
+    "id": "dazn",
+    "name": "DAZN",
+    "category": "sports_streaming",
+    "website": "https://www.dazn.com",
+    "plans": [
+      {
+        "tier": "Standard",
+        "monthlyPrice": 24.99,
+        "annualPrice": 224.99,
+        "features": ["NFL Game Pass", "Boxing", "MMA", "2 simultaneous streams"]
+      },
+      {
+        "tier": "Plus",
+        "monthlyPrice": 39.99,
+        "annualPrice": null,
+        "features": ["All Standard content", "4 simultaneous streams", "Select live events"]
+      }
+    ],
+    "lastVerified": "2026-03-24"
+  }
+]
